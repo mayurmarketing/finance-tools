@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Incrementality &middot; Finance for Marketing Leaders</title>
+<meta name="description" content="Incrementality for marketers: the concept, its tree of components, two worked examples, and a lift calculator.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html">Finance for Marketing Leaders</a>
+    <span class="brand-note">07 / 10</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="topic-head">
+    <a class="crumb" href="index.html">&larr; All topics</a>
+    <h1>Incrementality</h1>
+    <p class="topic-sub">Proving you caused the revenue instead of being in the room when it happened.</p>
+    <ul class="jump"><li><a href="#concept">1. Concept</a></li><li><a href="#tree">2. Tree of components</a></li><li><a href="#examples">3. Examples</a></li><li><a href="#calculator">Calculator</a></li><li><a href="#guide">4. Marketer's guide</a></li></ul>
+  </div>
+
+  <section class="part" id="concept">
+    <h2>1) Concept</h2>
+    <h3>What it is</h3>
+    <p>Attribution gives a source credit for a sale under a chosen rule. Incrementality measures how many additional sales happen because the activity ran, compared with what would have happened without it. A holdout is a randomly assigned comparison group kept out of the activity you are testing.</p><p>Marketers are judged on the difference, because an ad can take credit for customers who would have bought anyway.</p>
+    <p class="pull">Campaign credit is a bookkeeping rule. Extra sales need a fair comparison.</p>
+  </section>
+
+  <section class="part" id="tree">
+    <h2>2) Its tree diagram of components</h2>
+    <h3>The tree</h3>
+    <div class="tree-wrap">
+<div class="tree-root">Additional sales and contribution caused</div>
+<div class="tree-bar"></div>
+<div class="tree-grid cols3">
+<div class="branch">
+<div class="branch-head">Measure the test group</div>
+<ul class="leaves">
+<li class="leaf"><b>Number assigned to test</b><span>Experiment assignment list</span></li>
+<li class="leaf"><b>Test first-time payments</b><span>CRM matched to billing</span></li>
+<li class="leaf"><b>Tested campaign cost</b><span>Ad invoices and test costs</span></li>
+</ul></div>
+<div class="branch">
+<div class="branch-head">Measure the holdout</div>
+<ul class="leaves">
+<li class="leaf"><b>Number assigned to holdout</b><span>Experiment assignment list</span></li>
+<li class="leaf"><b>Holdout first-time payments</b><span>Same match rule and dates</span></li>
+<li class="leaf"><b>Holdout campaign cost</b><span>Spend logs; often zero</span></li>
+</ul></div>
+<div class="branch">
+<div class="branch-head">Turn lift into money</div>
+<ul class="leaves">
+<li class="leaf"><b>Net contribution per extra sale</b><span>Finance by account or order</span></li>
+<li class="leaf"><b>Added operating / sale costs</b><span>Sales and direct cost owners</span></li>
+<li class="leaf"><b>Smallest useful sales lift</b><span>Cost ÷ unit contribution</span></li>
+</ul></div>
+</div></div>
+<p class="tree-note">Calculation: take the difference in paid rates and multiply by the test group size. Subtract only added cost when converting lift into extra contribution; do not double count direct costs already in the per-sale margin. Ask the measurement owner for the uncertainty range and whether it crosses the profit threshold.</p>
+  </section>
+
+  <section class="part" id="examples">
+    <h2>3) Examples</h2>
+    <h3>Two worked cases</h3>
+    <p>Both are made up to be checkable on a calculator. They are not benchmarks and not company figures.</p>
+    <div class="ex" style="margin-top:0">
+      <h4>Consumer / A home brand tests retargeting ads</h4>
+      <p class="who">Retargeting reaches people who previously visited or showed interest. 9,000 eligible prospects go into the test and 6,000 into a holdout, with random assignment, equal follow-up and ₹9,000 incremental campaign spend.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Test 9,000 prospects, holdout 6,000</caption>
+          <thead><tr><th>Check</th><th class="num">Calculator steps</th><th class="num">Result</th></tr></thead>
+          <tbody><tr><td>Paid rates</td><td class="num">198 ÷ 9,000; 120 ÷ 6,000</td><td class="num">2.2%; 2.0%</td></tr><tr><td>Extra orders</td><td class="num">(2.2% − 2.0%) × 9,000</td><td class="num">18</td></tr><tr><td>Incremental acquisition cost per extra order</td><td class="num">₹9,000 ÷ 18</td><td class="num">₹500</td></tr><tr><td>Extra contribution after campaign, at ₹600 each</td><td class="num">18 × ₹600 − ₹9,000</td><td class="num">₹1,800</td></tr></tbody>
+        </table>
+      </div>
+      <div class="ex-foot"><button class="btn ghost" type="button" data-load="a">Load this into the calculator</button><span class="ex-note">Attribution would have claimed all 198 orders. Only 18 came because of the ads.</span></div>
+    </div><div class="ex">
+      <h4>B2B edtech / A platform tests lead-generation ads</h4>
+      <p class="who">Both groups have 20,000 assigned prospects. Media costs ₹6L more in the test than the holdout. The ad platform attributes 100 accounts to the campaign.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Test and holdout, 20,000 each</caption>
+          <thead><tr><th>Check</th><th class="num">Calculator steps</th><th class="num">Result</th></tr></thead>
+          <tbody><tr><td>Paid rates</td><td class="num">160 ÷ 20,000; 120 ÷ 20,000</td><td class="num">0.8%; 0.6%</td></tr><tr><td>Extra new accounts</td><td class="num">(0.8% − 0.6%) × 20,000</td><td class="num">40</td></tr><tr><td>Incremental CAC</td><td class="num">₹6L ÷ 40</td><td class="num">₹15,000</td></tr><tr><td>Platform-attributed CAC</td><td class="num">₹6L ÷ 100 claimed accounts</td><td class="num">₹6,000</td></tr><tr><td>Extra contribution after media, at ₹15,000 each</td><td class="num">40 × ₹15,000 − ₹6L</td><td class="num">₹0</td></tr></tbody>
+        </table>
+      </div>
+      <div class="ex-foot"><button class="btn ghost" type="button" data-load="b">Load this into the calculator</button><span class="ex-note">The best estimate breaks even before the extra cost of closing deals.</span></div>
+    </div>
+  </section>
+
+  <section class="calc" id="calculator">
+    <div class="calc-head">
+      <h2>The calculator</h2>
+      <p>Two groups, one difference. This gives you extra sales, what each extra sale cost, and whether the lift paid for itself.</p>
+    </div>
+    <div class="calc-body">
+      <div class="calc-inputs">
+        <fieldset><legend>Who was in the test</legend><div class="field"><label for="tsize">Assigned to the test</label><input id="tsize" type="number" min="0" step="1" inputmode="decimal" value="9000"></div><div class="field"><label for="tpaid">Paid in the test</label><input id="tpaid" type="number" min="0" step="1" inputmode="decimal" value="198"></div><div class="field"><label for="hsize">Assigned to the holdout</label><input id="hsize" type="number" min="0" step="1" inputmode="decimal" value="6000"></div><div class="field"><label for="hpaid">Paid in the holdout</label><input id="hpaid" type="number" min="0" step="1" inputmode="decimal" value="120"></div></fieldset><fieldset><legend>Money</legend><div class="field"><label for="spend">Extra campaign spend (₹)</label><input id="spend" type="number" min="0" step="1" inputmode="decimal" value="9000"></div><div class="field"><label for="contrib">Contribution per extra sale (₹)</label><input id="contrib" type="number" min="0" step="1" inputmode="decimal" value="600"></div></fieldset>
+        <div class="calc-actions">
+          <button class="btn" type="button" id="clear">Clear all</button>
+          <button class="btn ghost" type="button" data-load="a">D2C example</button><button class="btn ghost" type="button" data-load="b">B2B example</button>
+        </div>
+      </div>
+      <div class="calc-out">
+        <div class="res" id="res"></div>
+        <div id="outtable"></div>
+        <div class="verdict" id="verdict">Enter both groups to see the lift.</div>
+        <div class="warn" id="warn" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="part" id="guide">
+    <h2>4) Everything I need to know about it as a marketer</h2>
+    <h3>The working guide</h3>
+    <div class="guide">
+<div class="guide-item"><h4>How to compute it correctly</h4><p>Agree the main outcome, customer unit, window and smallest profitable result before launch. Randomly assign eligible customers to a test and a holdout where possible. Count everyone as assigned even if the test ad never reaches them. Measure both groups with the same billing or CRM rules. Size the test with the measurement team before launch, include time for sales lag, and stick to the planned read date.</p><p>The difference in paid rates times test size estimates extra sales. If there is extra spend, divide it by extra sales only when the estimated lift is positive. Report lift as a difference in percentage points or as relative lift, and say which. If the uncertainty range spans the profit hurdle, the test is inconclusive for that decision. No detectable lift is not proof of zero lift.</p></div>
+<div class="guide-item"><h4>How to move it</h4><p>Test the next budget increase as well as the existing campaign when the decision is expansion. Keep measurement consistent while changing the offer, ad or targeting you control. Shift money toward segments where added sales pay for their added costs. Use attributed reports to run the channel day to day; use a good comparison to decide whether it earns its keep.</p></div>
+<div class="guide-item"><h4>What breaks it</h4><p>The holdout unknowingly sees other versions of the same campaign, assigned groups get different sales follow-up, and the test ends before deals close. Comparing people who saw ads with people who did not often compares different people. Before and after alone cannot rule out seasonality, offer changes or other marketing.</p></div>
+<div class="guide-item"><h4>The mistake most people make</h4><p>They stop after a good week, or compare who clicked with who did not. Put the fairness check and the read date in writing before spending. If a random test is unavailable, ask about matched areas with similar prior trends and little spillover.</p></div>
+<div class="guide-item"><h4>Use it at Graphy</h4><p>Draft, do not launch, a holdout proposal for one spend decision. Name one outcome, the audience, the lift needed to break even, the approval owner and the read date. Have the measurement owner check whether the study can detect that lift at current volumes.</p></div>
+<div class="guide-item"><h4>Say to a founder</h4><p class="say">"The channel claims 100 customers; our holdout estimates 40 extra. That just covers the tested media spend before sales costs, so I would hold the increase pending a stronger result."</p></div>
+</div>
+  </section>
+
+  <div class="pager">
+    <a href="forecasting-in-ranges.html">&larr; Forecasting in ranges</a>
+    <a href="channel-pnl.html">Channel P&amp;L and kill rules &rarr;</a>
+  </div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Examples are illustrative, not company figures or industry benchmarks. Keep employer data in approved systems and use only permitted aggregates.</p>
+  </div>
+</footer>
+
+<script src="calc.js"></script>
+<script>
+
+var IDS = ['tsize','tpaid','hsize','hpaid','spend','contrib'];
+function compute(){
+  var ts = FT.num('tsize'), tp = FT.num('tpaid'), hs = FT.num('hsize'), hp = FT.num('hpaid');
+  var spend = FT.num('spend'), contrib = FT.num('contrib');
+  var tr = ts ? tp/ts : 0, hr = hs ? hp/hs : 0;
+  var lift = tr - hr;
+  var extra = lift * ts;
+  var incCac = extra > 0 ? spend/extra : null;
+  var extraContrib = extra * contrib - spend;
+  var breakevenExtra = contrib > 0 ? spend/contrib : null;
+  var breakevenLift = (breakevenExtra !== null && ts) ? breakevenExtra/ts : null;
+
+  FT.cards('res', [
+    {k:'Test paid rate', v:FT.pct(tr,2), s:tp.toLocaleString('en-IN') + ' of ' + ts.toLocaleString('en-IN')},
+    {k:'Holdout paid rate', v:FT.pct(hr,2), s:hp.toLocaleString('en-IN') + ' of ' + hs.toLocaleString('en-IN')},
+    {k:'Extra sales', v:extra > 0 ? Math.round(extra).toLocaleString('en-IN') : '0', s:'lift of ' + (lift*100).toFixed(2) + ' points', key:true},
+    {k:'Incremental CAC', v:incCac === null ? '\u2014' : FT.inr(incCac), s:incCac === null ? 'no positive lift to divide by' : 'per extra sale'}
+  ]);
+
+  FT.table('outtable', ['Line', 'Value'], [
+    ['Difference in paid rate', {t:(lift*100).toFixed(2) + ' points', cls:'num'}],
+    ['Relative lift', {t:hr ? FT.pct(lift/hr) : '\u2014', cls:'num'}],
+    ['Extra sales from the test group', {t:Math.round(extra).toLocaleString('en-IN'), cls:'num'}],
+    ['Extra campaign spend', {t:FT.inr(spend), cls:'num'}],
+    ['Contribution from extra sales', {t:FT.inr(extra*contrib), cls:'num'}],
+    [{t:'Contribution after campaign spend', cls:'good'}, {t:FT.inr(extraContrib), cls:'num ' + (extraContrib < 0 ? 'bad' : 'good')}],
+    ['Lift needed to break even', {t:breakevenLift === null ? '\u2014' : (breakevenLift*100).toFixed(2) + ' points', cls:'num'}]
+  ]);
+
+  if (!ts || !hs) { FT.verdict('Enter both group sizes. Comparing groups of different sizes without rates is the classic error.'); }
+  else if (extra <= 0) { FT.verdict('There is <b>no positive lift</b> here: the holdout did as well or better than the test. That is not proof the ads did nothing, but it is not evidence they did anything either.'); }
+  else {
+    var v = 'The test group converted at <b>' + FT.pct(tr,2) + '</b> against <b>' + FT.pct(hr,2) + '</b> in the holdout, so about <b>' + Math.round(extra) + ' of those sales happened because the campaign ran</b>.';
+    v += ' Each extra sale cost <b>' + (incCac === null ? '\u2014' : FT.inr(incCac)) + '</b>, and the campaign left <b>' + FT.inr(extraContrib) + '</b> after its own spend.';
+    FT.verdict(v);
+  }
+
+  FT.warn([
+    extra > 0 && extraContrib < 0 ? 'The lift does not pay for the campaign. Attribution will still show a good CAC, because it counts sales that would have happened anyway.' : '',
+    breakevenLift !== null && extra > 0 ? 'You needed at least ' + (breakevenLift*100).toFixed(2) + ' points of lift to break even.' : '',
+    ts && hs && Math.abs(ts/hs - 1) > 0.25 ? 'The groups are very different sizes. That is fine for rates, but say so when you present it.' : ''
+  ]);
+}
+FT.mount(IDS, compute);
+FT.bindExamples({
+  a:{tsize:9000,tpaid:198,hsize:6000,hpaid:120,spend:9000,contrib:600},
+  b:{tsize:20000,tpaid:160,hsize:20000,hpaid:120,spend:600000,contrib:15000}
+}, compute);
+
+</script>
+</body>
+</html>

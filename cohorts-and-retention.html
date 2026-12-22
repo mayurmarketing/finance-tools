@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cohorts and retention &middot; Finance for Marketing Leaders</title>
+<meta name="description" content="Cohorts and retention for marketers: the concept, its tree of components, two worked examples, and a cohort value calculator.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html">Finance for Marketing Leaders</a>
+    <span class="brand-note">05 / 10</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="topic-head">
+    <a class="crumb" href="index.html">&larr; All topics</a>
+    <h1>Cohorts and retention</h1>
+    <p class="topic-sub">Why month two matters more than month one.</p>
+    <ul class="jump"><li><a href="#concept">1. Concept</a></li><li><a href="#tree">2. Tree of components</a></li><li><a href="#examples">3. Examples</a></li><li><a href="#calculator">Calculator</a></li><li><a href="#guide">4. Marketer's guide</a></li></ul>
+  </div>
+
+  <section class="part" id="concept">
+    <h2>1) Concept</h2>
+    <h3>What it is</h3>
+    <p>A cohort is a group of customers who first paid in the same period or under the same offer. Retention is the share of that group who still meet a defined condition at a later age, such as paying in month two. A one-off purchase has a different repeat-purchase measure, and a yearly plan cannot show paid renewal in month two.</p><p>A marketer is judged on whether the customers they bought stay valuable after the first sale, not only on how many first payments came in.</p>
+    <p class="pull">Compare customers at the same age, and keep the original count as the denominator.</p>
+  </section>
+
+  <section class="part" id="tree">
+    <h2>2) Its tree diagram of components</h2>
+    <h3>The tree</h3>
+    <div class="tree-wrap">
+<div class="tree-root">Value and retention by customer age</div>
+<div class="tree-bar"></div>
+<div class="tree-grid cols3">
+<div class="branch">
+<div class="branch-head">Lock the starting group</div>
+<ul class="leaves">
+<li class="leaf"><b>First paid date per account</b><span>Billing records</span></li>
+<li class="leaf"><b>Number of original buyers</b><span>Deduped customer count</span></li>
+<li class="leaf"><b>Source or offer at entry</b><span>CRM / first invoice</span></li>
+</ul></div>
+<div class="branch">
+<div class="branch-head">Count who remains or returns</div>
+<ul class="leaves">
+<li class="leaf"><b>Paid subscription count at M2</b><span>Billing snapshot at the same age</span></li>
+<li class="leaf"><b>Repeat buyers in M2</b><span>Second orders, not renewals</span></li>
+<li class="leaf"><b>Refunds and reactivations</b><span>Finance and billing records</span></li>
+</ul></div>
+<div class="branch">
+<div class="branch-head">Match value to original CAC</div>
+<ul class="leaves">
+<li class="leaf"><b>Net sales at each age</b><span>Finance cohort totals</span></li>
+<li class="leaf"><b>Direct cost at each age</b><span>Service / product costs</span></li>
+<li class="leaf"><b>Group acquisition spend</b><span>Ads and costs mapped to the cohort</span></li>
+</ul></div>
+</div></div>
+<p class="tree-note">Ratios: retention or repeat rate is matching buyers divided by the original count. Contribution per original buyer is (group net sales minus direct costs) divided by the original count. Add contribution across completed months and compare it with the original acquisition cost per buyer. Leave unobserved months blank.</p>
+  </section>
+
+  <section class="part" id="examples">
+    <h2>3) Examples</h2>
+    <h3>Two worked cases</h3>
+    <p>Both are made up to be checkable on a calculator. They are not benchmarks and not company figures.</p>
+    <div class="ex" style="margin-top:0">
+      <h4>Consumer / A pantry brand looks beyond the first basket</h4>
+      <p class="who">Two groups of 200 first-time buyers. Each first order contributes ₹380 before acquisition and acquisition costs ₹435 per original buyer. A repeat order in month two contributes ₹220.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Two groups, same age, same CAC</caption>
+          <thead><tr><th>At the same age</th><th class="num">Group A</th><th class="num">Group B</th></tr></thead>
+          <tbody><tr><td>Month-two repeat buyers → rate</td><td class="num">60 ÷ 200 = 30%</td><td class="num">40 ÷ 200 = 20%</td></tr><tr><td>Month-two contribution per original buyer</td><td class="num">60 × ₹220 ÷ 200 = ₹66</td><td class="num">40 × ₹220 ÷ 200 = ₹44</td></tr><tr><td>Cumulative contribution per original buyer</td><td class="num">₹380 + ₹66 = ₹446</td><td class="num">₹380 + ₹44 = ₹424</td></tr><tr><td>Compared with ₹435 CAC</td><td class="num">₹11 ahead</td><td class="num">₹11 short</td></tr></tbody>
+        </table>
+      </div>
+      <div class="ex-foot"><button class="btn ghost" type="button" data-load="a">Load this into the calculator</button><span class="ex-note">Same spend, opposite verdict, decided entirely in month two.</span></div>
+    </div><div class="ex">
+      <h4>B2B edtech / Monthly educator subscriptions</h4>
+      <p class="who">Each group starts with 100 new accounts and costs ₹9L to acquire, ₹9,000 per original account. An active paid account contributes ₹4,000 a month before acquisition.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Two groups, same CAC, different retention</caption>
+          <thead><tr><th>At the same age</th><th class="num">Group A</th><th class="num">Group B</th></tr></thead>
+          <tbody><tr><td>Paying accounts in M1, M2, M3</td><td class="num">100 / 80 / 70</td><td class="num">100 / 60 / 45</td></tr><tr><td>M2 retention</td><td class="num">80 ÷ 100 = 80%</td><td class="num">60 ÷ 100 = 60%</td></tr><tr><td>Cumulative M3 contribution per original account</td><td class="num">(100 + 80 + 70) × ₹4,000 ÷ 100 = ₹10,000</td><td class="num">(100 + 60 + 45) × ₹4,000 ÷ 100 = ₹8,200</td></tr><tr><td>Compared with ₹9,000 CAC</td><td class="num">Paid back in M3</td><td class="num">₹800 short at M3</td></tr></tbody>
+        </table>
+      </div>
+      <div class="ex-foot"><button class="btn ghost" type="button" data-load="b">Load this into the calculator</button><span class="ex-note">Do not buy more of Group B without checking whether its weaker retention repeats, and why.</span></div>
+    </div>
+  </section>
+
+  <section class="calc" id="calculator">
+    <div class="calc-head">
+      <h2>The calculator</h2>
+      <p>One group, tracked by age. It keeps the original count as the denominator, so a shrinking group cannot flatter the result.</p>
+    </div>
+    <div class="calc-body">
+      <div class="calc-inputs">
+        <fieldset><legend>The group</legend><div class="field"><label for="buyers">Original buyers in the group</label><input id="buyers" type="number" min="0" step="1" inputmode="decimal" value="200"></div><div class="field"><label for="cac">Acquisition cost per buyer (₹)</label><input id="cac" type="number" min="0" step="1" inputmode="decimal" value="435"></div></fieldset><fieldset><legend>Who stays, and what they contribute (₹)</legend><div class="months months-2"><div class="month-cell"><span>Month 1 active</span><input id="m1" type="number" min="0" step="1" inputmode="numeric" value="200"></div><div class="month-cell"><span>Contribution each</span><input id="c1" type="number" min="0" step="1" inputmode="numeric" value="380"></div><div class="month-cell"><span>Month 2 active</span><input id="m2" type="number" min="0" step="1" inputmode="numeric" value="60"></div><div class="month-cell"><span>Contribution each</span><input id="c2" type="number" min="0" step="1" inputmode="numeric" value="220"></div><div class="month-cell"><span>Month 3 active</span><input id="m3" type="number" min="0" step="1" inputmode="numeric" value=""></div><div class="month-cell"><span>Contribution each</span><input id="c3" type="number" min="0" step="1" inputmode="numeric" value=""></div><div class="month-cell"><span>Month 4 active</span><input id="m4" type="number" min="0" step="1" inputmode="numeric" value=""></div><div class="month-cell"><span>Contribution each</span><input id="c4" type="number" min="0" step="1" inputmode="numeric" value=""></div></div><p class="hint">Active customers in each month of that customer's life, and what each active customer contributes in that month. Leave later months empty until they have happened.</p></fieldset>
+        <div class="calc-actions">
+          <button class="btn" type="button" id="clear">Clear all</button>
+          <button class="btn ghost" type="button" data-load="a">Pantry group A</button><button class="btn ghost" type="button" data-load="b">Educator group A</button>
+        </div>
+      </div>
+      <div class="calc-out">
+        <div class="res" id="res"></div>
+        <div id="outtable"></div>
+        <div class="verdict" id="verdict">Enter a group to see what each original buyer is worth.</div>
+        <div class="warn" id="warn" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="part" id="guide">
+    <h2>4) Everything I need to know about it as a marketer</h2>
+    <h3>The working guide</h3>
+    <div class="guide">
+<div class="guide-item"><h4>How to compute it correctly</h4><p>Define the start event and the retention event before pulling counts. For a monthly plan, use successful paid renewal or an active paid subscription, and state how you handle pauses, refunds, grace periods or reactivation. For an annual plan, show an early activity measure separately from paid renewal. For one-off products, say whether your repeat measure means repeat by day 60 or repeat during month two. Those are not the same.</p><p>Set rows by start month and columns by age since first payment. Use a stable original denominator. Put counts next to percentages, align the follow-up window, and mark incomplete cells blank. If you track both revenue and account retention, keep them separate: one account can pay more even as several others leave.</p></div>
+<div class="guide-item"><h4>How to move it</h4><p>Compare retention after offer, audience, onboarding or product changes. Look at the first useful action customers take, entry price and fit, time to activate, recurring support issues and reasons for refund or cancellation. Test one fix at a time if you need to know what caused the change. Check whether better retention actually raises contribution after serving costs.</p></div>
+<div class="guide-item"><h4>What breaks it</h4><p>Recent customers have not had time to renew, so make the comparison at the same age. A tiny group can swing on one refund. A channel's customers may buy a different offer. Better-performing cohorts are a place to investigate, not evidence that their channel caused the difference.</p></div>
+<div class="guide-item"><h4>The mistake most people make</h4><p>They divide by survivors. In the edtech example, 70 paid accounts in month three contribute ₹2.8L. Dividing by 70 gives ₹4,000 per active account. The acquisition comparison needs ₹2.8L ÷ 100 = ₹2,800 per original account.</p></div>
+<div class="guide-item"><h4>Use it at Graphy</h4><p>Build two rows for older first-paid months of the same plan. Add an early activity checkpoint if allowed, then paid retention and contribution at comparable ages. Mark the payback month or "not yet observed". Ask which group you would buy again.</p></div>
+<div class="guide-item"><h4>Say to a founder</h4><p class="say">"These groups cost the same. At month three one has paid back and the other is ₹800 short per original account. I would check customer fit and onboarding before buying more of the second group."</p></div>
+</div>
+  </section>
+
+  <div class="pager">
+    <a href="building-a-budget.html">&larr; Building a budget</a>
+    <a href="forecasting-in-ranges.html">Forecasting in ranges &rarr;</a>
+  </div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Examples are illustrative, not company figures or industry benchmarks. Keep employer data in approved systems and use only permitted aggregates.</p>
+  </div>
+</footer>
+
+<script src="calc.js"></script>
+<script>
+
+var IDS = ['buyers','cac','m1','c1','m2','c2','m3','c3','m4','c4'];
+function compute(){
+  var buyers = FT.num('buyers'), cac = FT.num('cac');
+  var months = [], cum = 0, payback = null, lastActiveMonth = 0;
+  for (var m = 1; m <= 4; m++){
+    var active = FT.num('m' + m), each = FT.num('c' + m);
+    var contribution = active * each;
+    cum += contribution;
+    if (active > 0) lastActiveMonth = m;
+    if (payback === null && buyers > 0 && (cum / buyers) >= cac && cac > 0) payback = m;
+    months.push({m:m, active:active, each:each, contribution:contribution, cum:cum});
+  }
+  var perBuyer = buyers > 0 ? cum / buyers : null;
+  var diff = (perBuyer !== null && cac > 0) ? perBuyer - cac : null;
+  var retention = (buyers > 0 && lastActiveMonth) ? months[lastActiveMonth-1].active / buyers : null;
+
+  FT.cards('res', [
+    {k:'Retention at M' + (lastActiveMonth || 1), v:retention === null ? '\u2014' : FT.pct(retention), s:months[(lastActiveMonth||1)-1].active + ' of ' + buyers + ' still active'},
+    {k:'Value per original buyer', v:perBuyer === null ? '\u2014' : FT.inr(perBuyer), s:'contribution through M' + (lastActiveMonth || 0)},
+    {k:'Against CAC', v:diff === null ? '\u2014' : (diff >= 0 ? '+' : '\u2212') + FT.inr(Math.abs(diff)), s:cac ? 'CAC ' + FT.inr(cac) : 'enter CAC', key:true},
+    {k:'Payback', v:payback ? 'Month ' + payback : (cac ? 'Not yet' : '\u2014'), s:payback ? 'cumulative contribution covers CAC' : 'no month covers CAC yet'}
+  ]);
+
+  var rows = months.filter(function(x){ return x.active > 0 || x.contribution > 0; }).map(function(x){
+    var pb = buyers > 0 ? x.cum / buyers : 0;
+    return ['M' + x.m,
+      {t:x.active.toLocaleString('en-IN'), cls:'num'},
+      {t:buyers ? FT.pct(x.active/buyers) : '\u2014', cls:'num'},
+      {t:FT.inr(x.contribution), cls:'num'},
+      {t:FT.inr(pb), cls:'num ' + (cac && pb >= cac ? 'good' : '')}];
+  });
+  FT.table('outtable', ['Month', 'Active', 'Retention', 'Contribution', 'Per original buyer'], rows.length ? rows : [['\u2014','\u2014','\u2014','\u2014','\u2014']]);
+
+  if (!buyers) { FT.verdict('Enter how many buyers were in the original group. That count stays the denominator all the way through.'); }
+  else if (!lastActiveMonth) { FT.verdict('Enter the active customers and their contribution for at least one month.'); }
+  else {
+    var v = 'This group is worth <b>' + FT.inr(perBuyer) + '</b> per original buyer by month ' + lastActiveMonth + ', against a CAC of <b>' + FT.inr(cac) + '</b>.';
+    if (diff !== null) v += diff >= 0 ? ' It is <b>' + FT.inr(diff) + ' ahead</b>.' : ' It is <b>' + FT.inr(Math.abs(diff)) + ' short</b>.';
+    if (payback) v += ' Payback lands in month ' + payback + '.';
+    FT.verdict(v);
+  }
+
+  FT.warn([
+    !cac ? 'Add the acquisition cost per original buyer to judge the group.' : '',
+    retention !== null && retention < 0.3 ? 'Only ' + FT.pct(retention) + ' of the group is still active. Check whether that is the plan before buying more like it.' : '',
+    lastActiveMonth && lastActiveMonth < 3 ? 'Judging a group on ' + lastActiveMonth + ' month' + (lastActiveMonth > 1 ? 's' : '') + ' of data. Compare groups at the same age, never at different ages.' : ''
+  ]);
+}
+FT.mount(IDS, compute);
+FT.bindExamples({
+  a:{buyers:200,cac:435,m1:200,c1:380,m2:60,c2:220,m3:'',c3:'',m4:'',c4:''},
+  b:{buyers:100,cac:9000,m1:100,c1:4000,m2:80,c2:4000,m3:70,c3:4000,m4:'',c4:''}
+}, compute);
+
+</script>
+</body>
+</html>

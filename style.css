@@ -168,6 +168,7 @@ legend{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(-
 }
 .field input:focus{outline:2px solid var(--accent-line);outline-offset:1px;border-color:var(--accent)}
 .months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.months.months-2{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
 .month-cell{display:flex;flex-direction:column;gap:4px}
 .month-cell span{font-size:11.5px;color:var(--muted);font-weight:600}
 .month-cell input{width:100%;text-align:right;font:inherit;font-size:14px;font-variant-numeric:tabular-nums;padding:7px 9px;border:1px solid var(--line-strong);border-radius:7px}
@@ -235,4 +236,30 @@ legend{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(-
   .topbar,.jump,.calc-actions,.pager{display:none}
   body{font-size:11pt}
   .calc{border-color:#999}
+}
+
+/* ---- multi-topic additions ---- */
+.res.res-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.scen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.scen .col{border:1px solid var(--line-strong);border-radius:9px;padding:10px 11px;background:#fff}
+.scen .col h5{margin:0 0 8px;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.scen .col .field{display:block;margin-bottom:9px}
+.scen .col .field label{display:block;font-size:12.5px;margin-bottom:4px}
+.scen .col .field input{width:100%;font-size:13.5px;padding:6px 8px}
+.tree-grid.cols3{grid-template-columns:repeat(3,minmax(190px,1fr))}
+.calc-table td.good{color:var(--accent);font-weight:600}
+.calc-table td.bad{color:#a4371f;font-weight:600}
+.calc-table th.num{text-align:right}
+.sub-head{margin:20px 0 6px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:650}
+.nb{white-space:nowrap}
+.calc-note{font-size:12.5px;color:var(--muted);margin:10px 0 0}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media (max-width:860px){
+  .scen{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .tree-grid.cols3{grid-template-columns:1fr}
+}
+@media (max-width:620px){
+  .res.res-3{grid-template-columns:1fr}
+  .scen .col .field input{width:96px}
 }
