@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAC, LTV and payback · Finance for Marketing Leaders</title>
+<meta name="description" content="Customer acquisition cost, lifetime value and payback: the concept, its tree of components, worked examples, and a calculator that runs your own numbers.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html">Finance for Marketing Leaders</a>
+    <span class="brand-note">01 / 10</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="topic-head">
+    <a class="crumb" href="index.html">&larr; All topics</a>
+    <h1>CAC, LTV and payback</h1>
+    <p class="topic-sub">What you pay for a customer, what they give back, and when you get it back. Three numbers, read together.</p>
+    <ul class="jump">
+      <li><a href="#concept">1. Concept</a></li>
+      <li><a href="#tree">2. Tree of components</a></li>
+      <li><a href="#examples">3. Examples</a></li>
+      <li><a href="#calculator">Calculator</a></li>
+      <li><a href="#guide">4. Marketer's guide</a></li>
+    </ul>
+  </div>
+
+  <!-- 1 CONCEPT -->
+  <section class="part" id="concept">
+    <h2>1) Concept</h2>
+    <h3>What it is</h3>
+    <p><strong>Customer acquisition cost (CAC)</strong> is the amount you spend to get one new paying customer. <strong>Lifetime value (LTV)</strong> is what you expect that customer to contribute over their time with you, after costs to serve and before acquisition. <strong>Payback</strong> is the time it takes for cumulative contribution to cover what you spent acquiring the customer.</p>
+    <p>A marketer is judged on all three because cheaper leads do not help if customers fail to buy, do not stay, or take longer to repay the spend than the business can fund.</p>
+    <p class="pull">Read all three together: what you pay, what the customer gives back, and when you get it back.</p>
+  </section>
+
+  <!-- 2 TREE -->
+  <section class="part" id="tree">
+    <h2>2) Its tree diagram of components</h2>
+    <h3>The tree</h3>
+
+    <div class="tree-wrap">
+      <div class="tree-root">Customer acquisition cost = spend &divide; new buyers</div>
+      <div class="tree-bar"></div>
+      <div class="tree-grid">
+        <div class="branch">
+          <div class="branch-head">Add direct acquisition costs</div>
+          <ul class="leaves">
+            <li class="leaf"><b>Media spend</b><span>Ad invoices</span></li>
+            <li class="leaf"><b>Creative production</b><span>Vendor bills or payroll</span></li>
+            <li class="leaf"><b>Sales commissions</b><span>Finance commission ledger</span></li>
+          </ul>
+        </div>
+        <div class="branch">
+          <div class="branch-head">Add allocated acquisition costs</div>
+          <ul class="leaves">
+            <li class="leaf"><b>Acquisition tools</b><span>Subscriptions &times; usage share</span></li>
+            <li class="leaf"><b>Agency and freelance fees</b><span>Supplier invoices &times; share</span></li>
+            <li class="leaf"><b>Acquisition staff cost</b><span>Payroll &times; time share</span></li>
+          </ul>
+        </div>
+        <div class="branch">
+          <div class="branch-head">Count first-time buyers</div>
+          <ul class="leaves">
+            <li class="leaf"><b>Distinct first paid accounts</b><span>Billing plus CRM</span></li>
+            <li class="leaf"><b>Duplicates and prior buyers</b><span>Billing history; exclude them</span></li>
+            <li class="leaf"><b>Refunded first orders</b><span>Refund ledger; apply the rule</span></li>
+          </ul>
+        </div>
+        <div class="branch">
+          <div class="branch-head">Promo / refund check</div>
+          <ul class="leaves">
+            <li class="leaf"><b>Acquisition-only incentives</b><span>Approved promo spend</span></li>
+            <li class="leaf"><b>Price discounts</b><span>Invoices; normally net sales</span></li>
+            <li class="leaf"><b>Refunds</b><span>Credit notes; normally net sales</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tree-wrap" style="margin-top:34px">
+      <div class="tree-root">Customer value and time to recover cost</div>
+      <div class="tree-bar"></div>
+      <div class="tree-grid" style="grid-template-columns:repeat(2,minmax(220px,1fr))">
+        <div class="branch">
+          <div class="branch-head">Contribution-based lifetime value</div>
+          <ul class="leaves">
+            <li class="leaf"><b>Net sales by cohort month</b><span>Finance, net of refunds, ex GST</span></li>
+            <li class="leaf"><b>Direct service cost by month</b><span>Finance cost ledger</span></li>
+          </ul>
+        </div>
+        <div class="branch">
+          <div class="branch-head">Payback month</div>
+          <ul class="leaves">
+            <li class="leaf"><b>Cumulative contribution per buyer</b><span>Cohort table by age</span></li>
+            <li class="leaf"><b>CAC for those same buyers</b><span>Spend and first-paid count above</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <p class="tree-note">Read this as arithmetic. Add the amounts in the first two branches with no overlap, divide by eligible first-time buyers. The last branch is a reconciliation, not an instruction to add all discounts and refunds to CAC. An incentive belongs in acquisition only if Finance classifies it there, so you never deduct the same rupee in two places. CRM is the customer relationship management system. A cohort is a group that started together.</p>
+  </section>
+
+  <!-- 3 EXAMPLES -->
+  <section class="part" id="examples">
+    <h2>3) Examples</h2>
+    <h3>Two worked cases</h3>
+    <p>Both are made up to be checkable on a calculator. They are not benchmarks and not company figures.</p>
+
+    <div class="ex">
+      <h4>Consumer / A direct-to-consumer skin-care brand</h4>
+      <p class="who">100 first-time buyers, one acquisition cost, and repeat purchases. Count all 100 in every monthly average, including those who do not return.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>D2C case: ₹42,000 media, ₹6,000 creative, ₹2,000 tools, 100 first-time buyers</caption>
+          <thead><tr><th>Check</th><th>Calculator steps</th><th class="num">Result</th></tr></thead>
+          <tbody>
+            <tr><td>Media CAC</td><td>₹42,000 &divide; 100</td><td class="num">₹420</td></tr>
+            <tr><td>CAC with creative and tools</td><td>(₹42,000 + ₹6,000 + ₹2,000) &divide; 100</td><td class="num">₹500</td></tr>
+            <tr><td>Contribution per original buyer</td><td>Month 1 ₹320; month 2 adds ₹180; month 3 adds ₹100</td><td class="num">₹320 &rarr; ₹500 &rarr; ₹600</td></tr>
+            <tr><td>Payback and value so far</td><td>First cumulative amount at least ₹500</td><td class="num">Month 2; ₹600 at M3</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="ex-foot">
+        <button class="btn ghost" type="button" data-load="d2c">Load this into the calculator</button>
+        <span class="ex-note">The month the cumulative contribution crosses ₹500 is month 2. The buyer is worth ₹600 by month 3.</span>
+      </div>
+    </div>
+
+    <div class="ex">
+      <h4>B2B edtech / A creator platform sells to educators</h4>
+      <p class="who">₹3L of media generates 1,000 leads, of which 25 become first-time paying educator accounts after the normal close window.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>B2B case: ₹3,00,000 media, ₹25,000 sales cost, ₹5,000 agency, 25 first-time accounts</caption>
+          <thead><tr><th>Check</th><th>Calculator steps</th><th class="num">Result</th></tr></thead>
+          <tbody>
+            <tr><td>Media CAC</td><td>₹3,00,000 &divide; 25</td><td class="num">₹12,000</td></tr>
+            <tr><td>CAC with sales and agency costs</td><td>(₹3,00,000 + ₹25,000 + ₹5,000) &divide; 25</td><td class="num">₹13,200</td></tr>
+            <tr><td>Contribution per original account</td><td>M1 ₹5,000 + M2 ₹4,000 + M3 ₹3,000 + M4 ₹2,000</td><td class="num">₹14,000 by M4</td></tr>
+            <tr><td>Payback and value so far</td><td>₹12,000 at M3; ₹14,000 &ge; ₹13,200 at M4</td><td class="num">Month 4; ₹14,000 at M4</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="ex-foot">
+        <button class="btn ghost" type="button" data-load="b2b">Load this into the calculator</button>
+        <span class="ex-note">Payback for media alone is month 3. Add the cost to close the deals and you need one more month. Neither observed value is a forecast of the customer's whole life.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section class="calc" id="calculator">
+    <div class="calc-head">
+      <h2>The calculator</h2>
+      <p>Put your own numbers in and every figure below updates. Media CAC, full CAC, the month the buyer repays you, and what the buyer is worth so far.</p>
+    </div>
+
+    <div class="calc-body">
+      <div class="calc-inputs">
+        <fieldset>
+          <legend>Spend this period (₹)</legend>
+          <div class="field"><label for="media">Media spend</label><input id="media" type="number" min="0" step="1" inputmode="numeric" value="42000"></div>
+          <div class="field"><label for="creative">Creative and production</label><input id="creative" type="number" min="0" step="1" inputmode="numeric" value="6000"></div>
+          <div class="field"><label for="tools">Tools and allocated</label><input id="tools" type="number" min="0" step="1" inputmode="numeric" value="2000"></div>
+          <div class="field"><label for="sales">Sales and agency</label><input id="sales" type="number" min="0" step="1" inputmode="numeric" value="0"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Who it produced</legend>
+          <div class="field"><label for="buyers">First-time paying customers</label><input id="buyers" type="number" min="0" step="1" inputmode="numeric" value="100"></div>
+          <div class="field"><label for="leads">Leads (optional)</label><input id="leads" type="number" min="0" step="1" inputmode="numeric" value=""></div>
+          <p class="hint">Buyers, not leads. A lead is not a customer until money has moved.</p>
+        </fieldset>
+
+        <fieldset>
+          <legend>What one customer contributes (₹)</legend>
+          <div class="months">
+            <div class="month-cell"><span>Month 1</span><input id="m1" type="number" min="0" step="1" inputmode="numeric" value="320"></div>
+            <div class="month-cell"><span>Month 2</span><input id="m2" type="number" min="0" step="1" inputmode="numeric" value="180"></div>
+            <div class="month-cell"><span>Month 3</span><input id="m3" type="number" min="0" step="1" inputmode="numeric" value="100"></div>
+            <div class="month-cell"><span>Month 4</span><input id="m4" type="number" min="0" step="1" inputmode="numeric" value=""></div>
+            <div class="month-cell"><span>Month 5</span><input id="m5" type="number" min="0" step="1" inputmode="numeric" value=""></div>
+            <div class="month-cell"><span>Month 6</span><input id="m6" type="number" min="0" step="1" inputmode="numeric" value=""></div>
+          </div>
+          <p class="hint">Net sales less direct service cost, per original buyer. Leave a month empty if you have no data for it.</p>
+        </fieldset>
+
+        <div class="calc-actions">
+          <button class="btn" type="button" id="clear">Clear all</button>
+          <button class="btn ghost" type="button" data-load="d2c">D2C example</button>
+          <button class="btn ghost" type="button" data-load="b2b">B2B example</button>
+        </div>
+      </div>
+
+      <div class="calc-out">
+        <div class="res">
+          <div class="res-card">
+            <div class="k">Media CAC</div>
+            <div class="v" id="out-media-cac">&mdash;</div>
+            <div class="s" id="out-media-cac-sub">&nbsp;</div>
+          </div>
+          <div class="res-card key">
+            <div class="k">Full CAC</div>
+            <div class="v" id="out-full-cac">&mdash;</div>
+            <div class="s" id="out-full-cac-sub">&nbsp;</div>
+          </div>
+          <div class="res-card">
+            <div class="k">Payback</div>
+            <div class="v" id="out-payback">&mdash;</div>
+            <div class="s" id="out-payback-sub">&nbsp;</div>
+          </div>
+          <div class="res-card">
+            <div class="k">Value so far</div>
+            <div class="v" id="out-ltv">&mdash;</div>
+            <div class="s" id="out-ltv-sub">&nbsp;</div>
+          </div>
+        </div>
+
+        <table class="calc-table">
+          <thead>
+            <tr><th>Month</th><th class="num">Contribution</th><th class="num">Cumulative</th><th>Vs full CAC</th></tr>
+          </thead>
+          <tbody id="month-rows">
+            <tr><td colspan="4" style="color:#66707c">Enter spend, buyers and contribution to see the payback path.</td></tr>
+          </tbody>
+        </table>
+
+        <div class="verdict" id="verdict">Enter your numbers to see the reading.</div>
+        <div class="warn" id="warn" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 GUIDE -->
+  <section class="part" id="guide">
+    <h2>4) Everything I need to know about it as a marketer</h2>
+    <h3>The working guide</h3>
+
+    <div class="guide">
+      <div class="guide-item">
+        <h4>How to compute it correctly</h4>
+        <p>Write the customer unit, the closed sales window, the source rule and the costs included before you calculate. Keep media CAC and broader CAC separately labelled. Deduplicate by billing account, exclude renewals, and make the refunded-first-order rule explicit. Never calculate paid CAC with all organic customers in the denominator. Put unknown source in its own row.</p>
+        <p>Take each month's net earned revenue less direct service costs for the same original group, and divide by the starting customer count. Add months to find the first point cumulative contribution meets CAC. Use observed value through a stated month first. To estimate LTV beyond it, use mature retention data, name the horizon and assumptions, and show a lower case. Do not treat annual prepayment as earned revenue on day one. Show cash recovery separately.</p>
+      </div>
+
+      <div class="guide-item">
+        <h4>How to move it</h4>
+        <p>Lower CAC by improving lead qualification or close rate, not just lead price. Improve LTV by solving the reasons customers refund, fail to activate or do not renew. Shorten cash payback by checking when cash is collected and when commissions, fees and ads are paid. Shift mix only once you understand the effect on the next group, not just the cheapest historic group.</p>
+      </div>
+
+      <div class="guide-item">
+        <h4>What breaks it</h4>
+        <p>Comparing a 10-day lead group with one that had 60 days to close. Using campaign-reported purchases instead of first-time paid accounts. Hidden costs, late refunds, deep discounts, or costly customers whom gross revenue makes look attractive. There is no universal correct LTV to CAC ratio. The required payback depends on cash, cost stability and risk.</p>
+      </div>
+
+      <div class="guide-item">
+        <h4>The mistake most people make</h4>
+        <p>They celebrate cost per lead. At ₹300 per lead and 2.5% conversion, media CAC is ₹12,000. At ₹240 and 1.6%, it is ₹15,000. Cheaper leads increased CAC by 25%.</p>
+      </div>
+
+      <div class="guide-item">
+        <h4>Use it at Graphy</h4>
+        <p>Choose a mature Meta or Google lead group. Build a four-number card: media CAC, CAC including allocated costs, observed contribution by customer age, and payback month or "not yet observed". Put source coverage and the costs you could not get below it.</p>
+      </div>
+
+      <div class="guide-item">
+        <h4>Say to a founder</h4>
+        <p class="say">"We pay ₹13,200 per new account including sales costs. The group earns that back in month four. If we need the cash back sooner, I would fix conversion before raising the budget."</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="pager">
+    <a href="index.html">&larr; All topics</a>
+    <span>02 Contribution margin, next</span>
+  </div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Examples are illustrative, not company figures or industry benchmarks. Keep employer data in approved systems and use only permitted aggregates.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var ids = ['media','creative','tools','sales','buyers','leads','m1','m2','m3','m4','m5','m6'];
+
+  function el(id){ return document.getElementById(id); }
+  function num(id){
+    var v = parseFloat(el(id).value);
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function inr(n){
+    if (n === null || !isFinite(n)) return '\u2014';
+    return '\u20B9' + new Intl.NumberFormat('en-IN', {maximumFractionDigits:0}).format(Math.round(n));
+  }
+  function pct(n){ return (n*100).toFixed(1) + '%'; }
+
+  var D2C = {media:42000, creative:6000, tools:2000, sales:0, buyers:100, leads:'', m1:320, m2:180, m3:100, m4:'', m5:'', m6:''};
+  var B2B = {media:300000, creative:0, tools:0, sales:30000, buyers:25, leads:1000, m1:5000, m2:4000, m3:3000, m4:2000, m5:'', m6:''};
+
+  function fill(obj){
+    ids.forEach(function(k){ el(k).value = (obj[k] === undefined ? '' : obj[k]); });
+    compute();
+  }
+
+  function compute(){
+    var media = num('media'), creative = num('creative'), tools = num('tools'), sales = num('sales');
+    var buyers = num('buyers'), leads = num('leads');
+    var months = [num('m1'), num('m2'), num('m3'), num('m4'), num('m5'), num('m6')];
+    var direct = media;
+    var full = media + creative + tools + sales;
+
+    var mediaCAC = buyers > 0 ? direct / buyers : null;
+    var fullCAC  = buyers > 0 ? full / buyers : null;
+
+    var horizon = 0;
+    months.forEach(function(v,i){ if (v > 0) horizon = i + 1; });
+
+    var cum = [], running = 0;
+    months.forEach(function(v){ running += v; cum.push(running); });
+
+    var ltv = horizon > 0 ? cum[horizon-1] : 0;
+
+    function paybackMonth(target){
+      if (target === null || target <= 0 || horizon === 0) return null;
+      for (var i = 0; i < horizon; i++){
+        if (cum[i] >= target) return i + 1;
+      }
+      return null;
+    }
+    var pbMedia = paybackMonth(mediaCAC);
+    var pbFull  = paybackMonth(fullCAC);
+
+    el('out-media-cac').textContent = inr(mediaCAC);
+    el('out-media-cac-sub').textContent = mediaCAC === null ? 'needs first-time buyers' : inr(direct) + ' media \u00F7 ' + buyers + ' buyers';
+
+    el('out-full-cac').textContent = inr(fullCAC);
+    el('out-full-cac-sub').textContent = fullCAC === null ? 'needs first-time buyers' : inr(full) + ' total \u00F7 ' + buyers + ' buyers';
+
+    el('out-payback').textContent = pbFull ? 'Month ' + pbFull : (horizon ? 'Not yet' : '\u2014');
+    el('out-payback-sub').textContent = pbFull
+      ? (pbMedia ? 'media alone: month ' + pbMedia : 'media alone: not yet covered')
+      : (horizon ? 'not covered in ' + horizon + ' month' + (horizon>1?'s':'') + ' entered' : 'needs contribution data');
+
+    el('out-ltv').textContent = horizon ? inr(ltv) : '\u2014';
+    el('out-ltv-sub').textContent = horizon ? 'through month ' + horizon + ', per original buyer' : 'needs contribution data';
+
+    var rows = el('month-rows');
+    rows.innerHTML = '';
+    if (!horizon){
+      rows.innerHTML = '<tr><td colspan="4" style="color:#66707c">Enter spend, buyers and contribution to see the payback path.</td></tr>';
+    } else {
+      for (var m = 1; m <= horizon; m++){
+        var c = cum[m-1];
+        var status;
+        if (fullCAC === null) status = '\u2014';
+        else if (c >= fullCAC) status = 'Covered';
+        else status = 'Short by ' + inr(fullCAC - c);
+        var tr = document.createElement('tr');
+        tr.innerHTML = '<td>M' + m + '</td><td class="num">' + inr(months[m-1]) + '</td><td class="num">' + inr(c) + '</td><td>' + status + '</td>';
+        rows.appendChild(tr);
+      }
+    }
+
+    var verdict = el('verdict');
+    var warn = el('warn');
+    warn.hidden = true;
+
+    if (!buyers){
+      verdict.innerHTML = 'Enter how many <b>first-time paying customers</b> the spend produced. Leads are not customers, and a CAC built on leads is a cost per lead with a better name.';
+    } else if (!media && !full){
+      verdict.innerHTML = 'Enter what you spent. With no spend there is no CAC to judge.';
+    } else {
+      var parts = [];
+      parts.push('You pay <b>' + inr(fullCAC) + '</b> per new customer including allocated costs, <b>' + inr(mediaCAC) + '</b> on media alone.');
+      if (pbFull){
+        parts.push('The group earns the full amount back in <b>month ' + pbFull + '</b>' + (pbMedia && pbMedia < pbFull ? ' (month ' + pbMedia + ' on media spend alone)' : '') + '.');
+      } else if (horizon){
+        parts.push('The group has <b>not</b> earned that back inside the ' + horizon + ' month' + (horizon>1?'s':'') + ' you entered.');
+      } else {
+        parts.push('Add what one customer contributes each month to see the payback month.');
+      }
+      if (horizon){
+        parts.push('Observed value is <b>' + inr(ltv) + '</b> per customer by month ' + horizon + '.');
+        if (fullCAC > 0) parts.push('That is <b>' + (ltv/fullCAC).toFixed(2) + '\u00D7</b> the full CAC so far.');
+      }
+      verdict.innerHTML = parts.join(' ');
+    }
+
+    var warnings = [];
+    if (leads > 0 && buyers > 0){
+      warnings.push('Cost per lead ' + inr(media/leads) + ', lead-to-customer ' + pct(buyers/leads) + '. Judge the pair together: a lower cost per lead with a worse conversion rate can raise CAC.');
+    }
+    if (buyers > 0 && full > 0 && media === 0){
+      warnings.push('Media spend is zero, so this CAC is all allocated cost. Check the period matches.');
+    }
+    if (horizon > 0 && horizon < 3){
+      warnings.push('You have ' + horizon + ' month' + (horizon>1?'s':'') + ' of contribution. Payback decided on one or two months is a guess, not a payback.');
+    }
+    if (warnings.length){
+      warn.hidden = false;
+      warn.innerHTML = warnings.join('<br>');
+    }
+  }
+
+  ids.forEach(function(id){
+    el(id).addEventListener('input', compute);
+  });
+  document.getElementById('clear').addEventListener('click', function(){
+    ids.forEach(function(id){ el(id).value = ''; });
+    compute();
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-load]'), function(b){
+    b.addEventListener('click', function(){
+      fill(b.getAttribute('data-load') === 'b2b' ? B2B : D2C);
+      var calc = document.getElementById('calculator');
+      if (calc && calc.scrollIntoView) calc.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+
+  compute();
+})();
+</script>
+
+</body>
+</html>
