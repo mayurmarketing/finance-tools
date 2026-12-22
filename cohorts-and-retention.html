@@ -163,7 +163,7 @@ function compute(){
   FT.cards('res', [
     {k:'Retention at M' + (lastActiveMonth || 1), v:retention === null ? '\u2014' : FT.pct(retention), s:months[(lastActiveMonth||1)-1].active + ' of ' + buyers + ' still active'},
     {k:'Value per original buyer', v:perBuyer === null ? '\u2014' : FT.inr(perBuyer), s:'contribution through M' + (lastActiveMonth || 0)},
-    {k:'Against CAC', v:diff === null ? '\u2014' : (diff >= 0 ? '+' : '\u2212') + FT.inr(Math.abs(diff)), s:cac ? 'CAC ' + FT.inr(cac) : 'enter CAC', key:true},
+    {k:'Against CAC', v:diff === null ? '\u2014' : (diff >= 0 ? '+\u2009' : '\u2212\u2009') + FT.inr(Math.abs(diff)), s:cac ? 'CAC ' + FT.inr(cac) : 'enter CAC', key:true},
     {k:'Payback', v:payback ? 'Month ' + payback : (cac ? 'Not yet' : '\u2014'), s:payback ? 'cumulative contribution covers CAC' : 'no month covers CAC yet'}
   ]);
 
